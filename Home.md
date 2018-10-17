@@ -9,3 +9,7 @@ You can implement the application in any language you prefer, though you should 
 
 We have verified that Node.js and .Net have both a speedtest.net library that comply with the GCP Speedtest API and a Pub/Sub library.
 
+**Node.js**
+* speedtest.net library: speedtest-net
+* Pub/Sub library: @google-cloud/pubsub
+
